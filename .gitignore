@@ -1,27 +1,24 @@
 # Python
-
 backend/venv/
-
 backend/__pycache__/
-
 backend/.env
 
 # uploads
-
 backend/uploads/
-
 backend/page_images/
 
 # vector db
-
 backend/chroma/
-
+backend/chroma_db/
+backend/uploads/
+backend/page_images/
+backend/__pycache__/
+backend/models/__pycache__/
+backend/routers/__pycache__/
+backend/services/__pycache__/
 # node
-
 frontend/node_modules/
-
 frontend/.next/
 
 # macOS
-
 .DS_Store
